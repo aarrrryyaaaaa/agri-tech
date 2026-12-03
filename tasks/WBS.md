@@ -3,9 +3,9 @@
 ## Milestones
 
 ### Milestone:1 Project Setup and Configuration: 
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
-- **Due:** N/A
+- **Due:** 2026-12-02
 
 This section outlines the necessary steps to set up the development environment for the Agri-Tech web application, including installation of tools, folder structure, and required packages for both frontend and backend development.
 
@@ -44,9 +44,9 @@ npm init -y
 Once the folders are set, navigate into each and install the necessary packages.
 
 ### Milestone 2: Backend Development: 
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
-- **Due:** N/A
+- **Due:** 2026-12-02
 
 Backend npm Packages
 Install in the /server directory:
@@ -113,9 +113,9 @@ Middleware verifies and authorizes user access.
 
 
 ### Milestone 3: Database development
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
-- **Due:** N/A
+- **Due:** 2026-12-02
 
 1. Configure MongoDB
 To manage and persist user and application data, we use MongoDB — a flexible, document-oriented NoSQL database — in combination with Mongoose, which is an elegant ODM (Object Data Modeling) library for Node.js. This setup allows seamless interaction with the MongoDB database through JavaScript/TypeScript.
@@ -131,9 +131,9 @@ Step 3: Create Schemas & Models
 The schemas are looks like for the Application. 
 
 ### Milestone 4: Frontend development 
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
-- **Due:** N/A
+- **Due:** 2026-12-02
 
 1. Setup React Application
 This step involves initializing and preparing the base environment for frontend development:
@@ -214,9 +214,9 @@ Make an API call using the entered city name.
 Retrieve and display the respective weather information on the UI.
 
 ### Milestone 5: Project Implementation
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
-- **Due:** N/A
+- **Due:** 2026-12-02
 
 Run the Complete Application and start backend and frontend servers:
 Backend
